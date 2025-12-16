@@ -26,7 +26,7 @@ console.log(formattedDate);
 const fn = `${day}-${month}-${year}.txt`;
 
     fs.writeFile(fn , " dal - bhat" , function (err) {
-        if (err) return res.send ("something went wrong");
+        if (err) return res.send ("something wentt wrong");
     })
 });
 
